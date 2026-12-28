@@ -39,8 +39,14 @@
 			"name": "career-evidence",
 			"source": "./plugins/career-evidence",
 			"strict": true,
-			"tags": ["career", "promotion", "evidence", "consulting", "writing"],
-			"version": "0.1.0"
+			"tags": [
+				"career",
+				"promotion",
+				"evidence",
+				"consulting",
+				"writing"
+			],
+			"version": "0.2.0"
 		},
 		{
 			"author": {
