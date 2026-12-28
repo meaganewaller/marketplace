@@ -1,0 +1,34 @@
+{
+	"pull_requests": [
+		{
+			"number": 412,
+			"title": "Detect dock window conflicts at booking",
+			"merged_at": "2026-10-20",
+			"author": "me",
+			"reviews": []
+		},
+		{
+			"number": 431,
+			"title": "Let carriers reschedule from the portal",
+			"merged_at": "2026-11-12",
+			"author": "me",
+			"linked_tickets": ["LRK-95"],
+			"reviews": [
+				{
+					"author": "Sam Okafor",
+					"affiliation": "Larkspur Freight, engineering manager",
+					"state": "approved",
+					"body": "This removes a whole class of phone calls. Nice."
+				}
+			]
+		}
+	],
+	"reviews_given": [
+		{
+			"pr": 440,
+			"author": "Sam Okafor",
+			"date": "2026-11-18",
+			"summary": "Pointed out a missing time-zone conversion; author fixed it before merge."
+		}
+	]
+}

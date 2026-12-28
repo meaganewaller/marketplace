@@ -1,0 +1,12 @@
+{
+	"tickets": [
+		{
+			"id": "LRK-95",
+			"title": "Carrier self-service rescheduling",
+			"created_by": "me",
+			"assignee": "me",
+			"created": "2026-11-02",
+			"completed": "2026-11-12"
+		}
+	]
+}

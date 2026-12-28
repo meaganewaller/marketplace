@@ -1,0 +1,10 @@
+{
+	"name": "career-evidence",
+	"version": "0.1.0",
+	"description": "Turns consulting work into scrubbed promotion evidence: mines client sources into a private evidence repo, coaches on gaps, drafts write-ups for internal, public, or client audiences, and drafts packet answers that cite every claim.",
+	"author": {
+		"name": "meaganewaller"
+	},
+	"keywords": ["career", "promotion", "evidence", "consulting", "writing"],
+	"license": "BlueOak-1.0.0"
+}

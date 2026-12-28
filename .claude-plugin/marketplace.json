@@ -34,6 +34,18 @@
 			"author": {
 				"name": "meaganewaller"
 			},
+			"category": "productivity",
+			"description": "Turns consulting work into scrubbed promotion evidence: mines client sources into a private evidence repo, coaches on gaps, drafts write-ups for internal, public, or client audiences, and drafts packet answers that cite every claim.",
+			"name": "career-evidence",
+			"source": "./plugins/career-evidence",
+			"strict": true,
+			"tags": ["career", "promotion", "evidence", "consulting", "writing"],
+			"version": "0.1.0"
+		},
+		{
+			"author": {
+				"name": "meaganewaller"
+			},
 			"category": "development",
 			"description": "Tracks a debugging session's hypotheses, evidence, and status as you work a hard bug -- so nothing gets re-tried, a paused session can be resumed cleanly, and recurring root-cause patterns surface across sessions over time.",
 			"name": "debug-session-tracker",

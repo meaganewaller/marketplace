@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: evidence-writeup-fixture-public
+tags: [behavior, evidence-writeup]
+context:
+  add_dirs: [resources]
