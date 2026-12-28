@@ -1,0 +1,12 @@
+engagement: "Larkspur Freight: Dock scheduling"
+client: Larkspur Freight
+criteria: criteria/staff.md
+packet_due: 2027-01-15
+since: 2026-11-01
+people: [Jo Rivera, Sam Okafor]
+fixture_sources: sources/
+never_write:
+  - customer identifiers
+  - { pattern: "\\bLRK-CUST-[0-9]+\\b", label: customer-ids }
+never_read:
+  - licensed/

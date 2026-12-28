@@ -36,6 +36,30 @@ Bun runtime, package management, testing, bundling, and standalone executables �
 
 ---
 
+### career-evidence
+
+[🧭 Plugin README](plugins/career-evidence/README.md)
+
+**Category:** productivity
+
+Turns consulting work into scrubbed promotion evidence: mines client sources into a private evidence repo, coaches on gaps, drafts write-ups for internal, public, or client audiences, and drafts packet answers that cite every claim.
+
+**Contains:**
+
+- **Skills:**
+  - `evidence-mine` - Mines a date range of your work into win files, ledger rows, open questions, and backlog candidates
+  - `evidence-coach` - Recomputes coverage per behavior, names gaps, suggests a few cheap moves, and drafts feedback asks
+  - `evidence-writeup` - Drafts a case study, decision record, talk outline, blog draft, or client doc for one audience
+  - `evidence-packet` - Drafts one packet answer per behavior, with every sentence traced to a win or ledger row
+
+**Installation:**
+
+```bash
+/plugin install career-evidence@meaganewaller-marketplace
+```
+
+---
+
 ### debug-session-tracker
 
 [🧭 Plugin README](plugins/debug-session-tracker/README.md)

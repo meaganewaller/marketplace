@@ -1,5 +1,6 @@
 {
 	"plugins/bun": "1.1.2",
+	"plugins/career-evidence": "0.1.0",
 	"plugins/debug-session-tracker": "0.2.3",
 	"plugins/dotfiles": "1.1.4",
 	"plugins/fnox": "1.0.2",

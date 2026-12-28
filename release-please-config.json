@@ -19,6 +19,23 @@
 			"initial-version": "1.0.0",
 			"release-type": "simple"
 		},
+		"plugins/career-evidence": {
+			"component": "career-evidence",
+			"extra-files": [
+				{
+					"jsonpath": "$.version",
+					"path": ".claude-plugin/plugin.json",
+					"type": "json"
+				},
+				{
+					"jsonpath": "$.plugins[?(@.name=='career-evidence')].version",
+					"path": "/.claude-plugin/marketplace.json",
+					"type": "json"
+				}
+			],
+			"initial-version": "0.1.0",
+			"release-type": "simple"
+		},
 		"plugins/debug-session-tracker": {
 			"component": "debug-session-tracker",
 			"extra-files": [

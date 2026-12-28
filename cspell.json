@@ -228,6 +228,7 @@
 		"vimrc",
 		"zsh-autosuggestions",
 		"zsh-syntax-highlighting",
-		"catpuccin"
+		"catpuccin",
+		"CUST"
 	]
 }
